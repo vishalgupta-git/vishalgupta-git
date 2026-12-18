@@ -16,6 +16,11 @@ Turns audio, video, PDFs and YouTube links into notes, summaries and transcripts
 - Started as OCR feeding an LLM, which got 55% of totals right. Sending the image straight to a vision-language model (Qwen2.5-VL) got 83% (15 of 18 CORD-v2 test receipts).
 - Adding the OCR text back made it worse, so I dropped it. The cost is speed: ~113 s per receipt on CPU. [See the raw results](https://github.com/vishalgupta-git/PaperTrail/tree/main/results).
 
+**[Agritech](https://github.com/vishalgupta-git/Agritech)** · answers sugarcane farming questions from government and research guides, fully local
+- Uses LangChain, ChromaDB and Ollama, with a focus on Uttar Pradesh, and shows the source passages with every answer.
+- Search finds the right page for 18 of 20 English test questions and 13 of 20 in Hindi (the original model got 0 in Hindi). Answers are in English only.
+- Of 10 answers checked by hand, 7 were correct, 1 partly and 2 wrong. When search misses the page, it can give the wrong dose, so [the README](https://github.com/vishalgupta-git/Agritech#limitations) says to check the source.
+
 **[GwentTracker](https://github.com/vishalgupta-git/GwentTracker)** · [open the live app](https://vishalgupta-git.github.io/GwentTracker/)
 - Reads a Witcher 3 save file in the browser and shows which Gwent cards are missing and where to find them. Nothing is uploaded.
 - Built with Svelte and tested with Playwright, with a fix merged from an outside contributor.
