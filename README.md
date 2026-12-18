@@ -1,40 +1,32 @@
-## Hi there, I'm Vishal 👋 
+# Hi, I'm Vishal
 
-I'm a **Full-Stack AI Engineer** and **Backend Architect** specializing in **Agentic Workflows**, **RAG Pipelines**, and **Computer Vision**. I bridge the gap between cutting-edge AI research and production-grade deployments.
+I'm an **AI Engineer (GenAI + Computer Vision)**. I build AI systems, measure them and run them in production.
 
-Currently, I am the founder and lead developer of **[Urvai](https://urvai.in)**, a self-hosted Agentic AI suite designed for privacy-first knowledge work.
+Open to **full-time, contract and freelance** work, remote or with relocation from Lucknow, India.
+[LinkedIn](https://www.linkedin.com/in/vishal-gupta-link) · [Email](mailto:vishalgupta0247@gmail.com) · [urvai.in](https://urvai.in)
 
-### 🚀 What I'm Working On
-- **Architecting Urvai**: Building a production platform for autonomous AI agents using **FastAPI**, **Celery**, and **Redis**.
-- **Agentic RAG**: Developing intelligent tool-routing systems with **ChromaDB** and **LangChain** for sub-12s local LLM inference.
-- **Vision Microservices**: Engineering scalable computer vision pipelines using **YOLO** and **OpenCV** for real-time monitoring.
-- **Infrastructure**: Orchestrating AI workloads across **Dockerized** environments and **Proxmox** virtualized hardware.
+## Projects
 
-### 🛠️ Tech Stack
+**[Urvai](https://urvai.in)** · live product, private code
+Turns audio, video, PDFs and YouTube links into notes, summaries and transcripts. I built it and run it alone, for 200+ signups and the first paying customers.
+- Speech-to-text (WhisperX, pyannote) and OCR run on my own GPU; OpenAI writes the structured output.
+- FastAPI, Celery/Redis and PostgreSQL, self-hosted on Proxmox. About 99% of jobs succeed, and transcription runs ~12× faster than real time.
 
-**Core AI & Orchestration:**
-<br/>
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![ChromaDB](https://img.shields.io/badge/ChromaDB-000000?style=for-the-badge&logo=chroma&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+**[PaperTrail](https://github.com/vishalgupta-git/PaperTrail)** · receipt image to validated JSON, fully local
+- Started as OCR feeding an LLM, which got 55% of totals right. Sending the image straight to a vision-language model (Qwen2.5-VL) got 83% (15 of 18 CORD-v2 test receipts).
+- Adding the OCR text back made it worse, so I dropped it. The cost is speed: ~113 s per receipt on CPU. [See the raw results](https://github.com/vishalgupta-git/PaperTrail/tree/main/results).
 
-**Backend & Infrastructure:**
-<br/>
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+**[GwentTracker](https://github.com/vishalgupta-git/GwentTracker)** · [open the live app](https://vishalgupta-git.github.io/GwentTracker/)
+- Reads a Witcher 3 save file in the browser and shows which Gwent cards are missing and where to find them. Nothing is uploaded.
+- Built with Svelte and tested with Playwright, with a fix merged from an outside contributor.
 
-### 🔗 Featured Projects
-- **[Urvai](https://urvai.in)**: A multi-modal AI tool suite for document intelligence, YouTube summarization, and automated Q&A.
-- **[Vision Monitor]**: A distributed employee monitoring system using YOLO and AWS Rekognition (Professional Work).
+## Work
 
-### 💬 Let's Connect
-I'm always open to collaborating on **Agentic AI**, **Local LLM deployment**, or **Scalable Backend Systems**. 
+**AI Engineer, UniConverge Technologies** · Jun 2025 – May 2026 · private code
+Joined as a Data Science Mentor, then moved to Computer Vision engineering on a surveillance project.
+- Took a live workstation-monitoring pipeline from ~8–10 FPS to 30 FPS by running YOLO only inside selected areas and moving database writes off the video thread.
+- Built CCTV face recognition on AWS (Kinesis Video Streams, YOLO, Rekognition, S3) with a FastAPI service for enrolling known faces.
 
-Explore my repositories and feel free to reach out!
+## Tools
 
----
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=vishalgupta-git&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=vishalgupta-git&theme=dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=vishalgupta-git&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=vishalgupta-git&theme=cobalt&no-frame=false&no-bg=true&margin-w=4)
+Python, FastAPI, PostgreSQL, Celery, Redis, Docker, AWS · LangChain, RAG, OpenAI API, Ollama · PyTorch, YOLO, OpenCV, WhisperX
