@@ -3,12 +3,12 @@
 I'm an **AI Engineer (GenAI + Computer Vision)**. I build AI systems, measure them and run them in production.
 
 Open to **full-time, contract and freelance** work, remote or with relocation from Lucknow, India.
-[LinkedIn](https://www.linkedin.com/in/vishal-gupta-link) · [Email](mailto:vishalgupta0247@gmail.com) · [urvai.in](https://urvai.in)
+[Portfolio](https://vishalgupta-git.github.io) · [LinkedIn](https://www.linkedin.com/in/vishal-gupta-link) · [Email](mailto:vishalgupta0247@gmail.com) · [urvai.in](https://urvai.in)
 
 ## Projects
 
 **[Urvai](https://urvai.in)** · live product, private code
-Turns audio, video, PDFs and YouTube links into notes, summaries and transcripts. I built it and run it alone, for 200+ signups and the first paying customers.
+Turns audio, video, PDFs and YouTube links into notes, summaries and transcripts. I built it and run it alone, for 200+ signups and the first paying customers. [How I built it](https://vishalgupta-git.github.io/urvai.html).
 - Speech-to-text (WhisperX, pyannote) and OCR run on my own GPU; OpenAI writes the structured output.
 - FastAPI, Celery/Redis and PostgreSQL, self-hosted on Proxmox. About 99% of jobs succeed, and transcription runs ~12× faster than real time.
 
@@ -18,8 +18,8 @@ Turns audio, video, PDFs and YouTube links into notes, summaries and transcripts
 
 **[Agritech](https://github.com/vishalgupta-git/Agritech)** · answers sugarcane farming questions from government and research guides, fully local
 - Uses LangChain, ChromaDB and Ollama, with a focus on Uttar Pradesh, and shows the source passages with every answer.
-- Search finds the right page for 18 of 20 English test questions and 13 of 20 in Hindi (the original model got 0 in Hindi). Answers are in English only.
-- Of 10 answers checked by hand, 7 were correct, 1 partly and 2 wrong. When search misses the page, it can give the wrong dose, so [the README](https://github.com/vishalgupta-git/Agritech#limitations) says to check the source.
+- Search finds the right page for 18 of 20 English questions that weren't used to choose the setup, and for 15 of 20 in Hindi (the English-only model got 0). Answers are in English only.
+- In a check of 10 answers against the guides, 8 were correct, 1 partly and 1 wrong. It can still mix up neighbouring pest entries, so [the README](https://github.com/vishalgupta-git/Agritech#limitations) says to check the source.
 
 **[GwentTracker](https://github.com/vishalgupta-git/GwentTracker)** · [open the live app](https://vishalgupta-git.github.io/GwentTracker/)
 - Reads a Witcher 3 save file in the browser and shows which Gwent cards are missing and where to find them. Nothing is uploaded.
